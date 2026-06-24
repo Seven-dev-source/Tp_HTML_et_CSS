@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  color: black;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  
+  background-image: url("imaga.png");
+  background-repeat: no-repeat;
+  background-position: center 200px;
+  background-size: 60%; /* DIMINUÉ : 60% au lieu de 85% */
+  min-height: 100vh;
+}
+
+header {
+  padding-top: 40px;
+}
+
+.titre-principal {
+  font-size: 70px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.menu-barre {
+  background-color: #f0f0f0;
+  padding: 12px 0;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
+  margin-top: 10px;
+}
+
+.menu-barre a {
+  text-decoration: none;
+  color: black;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0 25px;
+  padding: 5px 10px;
+}
+
+.menu-barre a:hover {
+  text-decoration: underline;
+  color: blue;
+  cursor: pointer;
+}
+
+/* EXCEPTIONS CORRIGÉES */
+.titre-principal:hover {
+  text-decoration: none !important;
+  color: black !important;
+  cursor: default;
+}
+
+h2 {
+  font-size: 28px;
+  text-decoration: underline; /* toujours souligné */
+  margin-bottom: 15px;
+  margin-top: 40px;
+}
+
+h2:hover {
+  text-decoration: underline !important; /* garde la ligne */
+  color: black !important; /* pas de bleu */
+  cursor: default;
+}
+
+.paragraphe-bas:hover {
+  text-decoration: none !important;
+  color: black !important;
+  cursor: default;
+}
+
+section {
+  padding-top: 420px; /* DIMINUÉ : 420px au lieu de 520px */
+}
+
+.paragraphe-bas {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+}

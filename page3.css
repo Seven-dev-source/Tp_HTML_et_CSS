@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+}
+
+/* Header image avec CONTACT */
+.contact-header {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.contact-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.contact-title {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  transform: translateY(-50%);
+  font-size: 72px;
+  font-weight: bold;
+  color: #000;
+  letter-spacing: 2px;
+}
+
+/* Section principale */
+.contact-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 40px;
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+/* Formulaire à gauche */
+.form-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 8px 0;
+  background: transparent;
+  color: #555;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.btn-envoyer {
+  margin-left: 15px;
+  padding: 6px 20px;
+  border: 1.5px solid #333;
+  border-radius: 25px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.btn-envoyer:hover {
+  background: #333;
+  color: #fff;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+.checkbox-group input {
+  margin-top: 3px;
+}
+
+.rgpd-text {
+  font-size: 13px;
+  color: #666;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+.btn-final {
+  margin-top: 25px;
+  padding: 12px 40px;
+  border: 1.5px solid #333;
+  border-radius: 30px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn-final:hover {
+  background: #333;
+  color: #fff;
+}
+
+/* Coordonnées à droite */
+.coordonnees {
+  flex: 1;
+  min-width: 300px;
+}
+
+.coordonnees h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.coordonnees p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+.coordonnees h3 {
+  font-weight: bold;
+  margin-top: 25px;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.email-block {
+  margin-top: 30px;
+}
+
+/* Responsive mobile */
+@media(max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    padding: 0 20px;
+  }
+  .contact-title {
+    font-size: 48px;
+    left: 5%;
+  }
+  .contact-header {
+    height: 280px;
+  }
+  .form-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .btn-envoyer {
+    margin-left: 0;
+    margin-top: 8px;
+    align-self: flex-start;
+  }
+}

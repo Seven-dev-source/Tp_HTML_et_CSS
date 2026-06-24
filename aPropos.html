@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>À propos - École Les Tournesols</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F7F3EA;
+            color: #2B2B2B;
+        }
+        header {
+            background-color: #2C4A6E;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+        }
+        h1 {
+            color: #2C4A6E;
+        }
+        .contenu-propos {
+            display: grid;
+            grid-template-columns: 300px 1fr;  /* colonne 1 = 300px fixe, colonne 2 = le reste */
+            gap: 20px;
+        }
+        .photo-ecole {
+            width: 100%;
+        }
+        p {
+            line-height: 1.6;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>École Les Tournesols</h2>
+        <nav>
+            <ul>
+                <li><a href="mini_projet2.html">Accueil</a></li>
+                <li><a href="aPropos.html">À propos</a></li>
+                <li><a href="servicesTP.html">Services</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>À propos de notre école</h1>
+
+        <!-- Grid avec 2 colonnes : image | texte -->
+        <div class="contenu-propos">
+          <img class="photo-du logo" src="images.jfif" alt="Photo du logo de l'école" width="300" height="300">
+            <p>
+                L'École Les Tournesols accompagne chaque enfant dans son
+                parcours scolaire avec attention et bienveillance. Notre
+                équipe pédagogique aide chaque élève à réussir, à son
+                propre rythme, dans des classes à taille humaine. En plus
+                des matières classiques, nous proposons des ateliers
+                d'art, de sport et de sciences.
+            </p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 École Les Tournesols</p>
+    </footer>
+</body>
+</html>

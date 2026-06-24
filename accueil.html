@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - Plateforme d'éducation</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1d3557;
+        }
+        .barreDeNavigation ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 15px 0;
+        }
+        .barreDeNavigation a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .barreDeNavigation a:hover {
+            color: #ffd166;
+        }
+        .hero {
+            background-color: #2a9d8f;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #ffd166;
+            color: #1d3557;
+            padding: 12px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: white;
+        }
+        .presentation {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+        .presentation h2 {
+            color: #1d3557;
+            margin-bottom: 15px;
+        }
+        footer {
+            background-color: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="barreDeNavigation">
+            <ul>
+                <li><a href="mini_projet2.html">Information</a></li>
+                <li><a href="aPropos.html">À propos</a></li>
+                <li><a href="contact.html">Services</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="servicesTP.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <h1>Bienvenue sur la plateforme d'éducation</h1>
+        <p>L'école, mon avenir.</p>
+        <a href="#presentation" class="btn">Découvrir</a>
+    </section>
+    <section class="presentation" id="presentation">
+        <p>
+            Notre plateforme accompagne les élèves dans leur réussite scolaire
+            en proposant un environnement d'apprentissage moderne, accessible
+            et adapté aux besoins de chacun.
+        </p>
+    </section>
+    <footer>
+        <p>&copy; 2026 Plateforme d'éducation - Tous droits réservés</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>École Nouvelle - Galerie Photos</title>
+    <style>
+        /* Variables de couleur pour un design propre */
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --light: #ecf0f1;
+            --dark: #333333;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: var(--dark);
+        }
+        header {
+            background-color: var(--primary);
+            padding: 15px 20px;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .logo {
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background 0.3s ease, transform 0.2s;
+        }
+        nav a:hover, nav a.active {
+            background-color: var(--secondary);
+            transform: translateY(-2px);
+        }
+        .gallery-section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .gallery-section h1 {
+            text-align: center;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        .gallery-section p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .gallery-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+        }
+        .gallery-item {
+            flex: 1 1 calc(33.333% - 25px); /* 3 colonnes sur grand écran */
+            min-width: 290px;
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            border-color: var(--secondary);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+        .gallery-desc {
+            padding: 15px;
+            text-align: center;
+            font-size: 15px;
+            font-weight: 500;
+            background: white;
+            border-top: 3px solid var(--primary);
+        }
+        footer {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">🏫 École Nouvelle</a>
+            <ul>
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="apropos.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="gallery-section">
+            <h1>Notre Galerie Photos</h1>
+            <p>Découvrez la vie quotidienne au sein de notre établissement scolaire.</p>
+            <div class="gallery-grid">
+                <article class="gallery-item">
+                    <img src="images.jfif" alt="Salle de classe vue du fond">
+                    <div class="gallery-desc">Salles de classe modernes</div>
+                </article>
+                <article class="gallery-item">
+                    <img src="laboratoire.jfif" alt="Le laboratoire de sciences">
+                    <div class="gallery-desc">Laboratoire de sciences</div>
+                </article>
+                <article class="gallery-item">
+                    <img src="biblioth.jfif" alt="La bibliothèque de l'école">
+                    <div class="gallery-desc">Bibliothèque et espace d'étude</div>
+                </article>
+                <article class="gallery-item">
+                    <img src="recreation.jfif" alt="Cour de récréation">
+                    <div class="gallery-desc">Espaces extérieurs et loisirs</div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 École Nouvelle - Projet Académique HTML5 / CSS3</p>
+    </footer>
+</body>
+</html>
